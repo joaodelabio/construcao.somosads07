@@ -49,7 +49,6 @@ function buildGalleryButton(item, list, index, dateLabel, lightbox) {
   button.dataset.reveal = "settle";
   button.style.setProperty("--col", String(index % 3));
   const kind = item.mediaType === "image" ? "foto" : "vídeo";
-  button.setAttribute("aria-label", `Abrir ${kind}: ${item.fullCaption || item.caption || "registro da obra"}`);
 
   const thumb = createEl("div", "gallery-thumb");
   const thumbSrc = resolveThumbSrc(item);
@@ -71,7 +70,8 @@ function buildGalleryButton(item, list, index, dateLabel, lightbox) {
   }
 
   const captionBox = createEl("div", "gallery-caption");
-  captionBox.setAttribute("aria-hidden", "true");
+  // Nome acessível = "Abrir foto:" (só leitor de tela) + o texto visível do card (WCAG 2.5.3).
+  captionBox.append(createEl("span", "sr-only", `Abrir ${kind}:`));
   if (item.caption) {
     captionBox.append(createEl("span", "gallery-stage", item.caption));
   }

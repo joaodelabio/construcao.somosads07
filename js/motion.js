@@ -41,27 +41,6 @@ export function revealWithin(rootEl = document) {
   });
 }
 
-function splitHeadlineWords(headingEl) {
-  if (!headingEl || headingEl.dataset.split === "true") return;
-  const text = headingEl.textContent.replace(/\s+/g, " ").trim();
-  if (!text) return;
-  headingEl.setAttribute("aria-label", text);
-  headingEl.replaceChildren();
-  text.split(" ").forEach((word, index, all) => {
-    const outer = document.createElement("span");
-    outer.className = "word";
-    outer.setAttribute("aria-hidden", "true");
-    const inner = document.createElement("span");
-    inner.className = "word-inner";
-    inner.textContent = word;
-    inner.style.setProperty("--i", String(index));
-    outer.append(inner);
-    headingEl.append(outer);
-    if (index < all.length - 1) headingEl.append(document.createTextNode(" "));
-  });
-  headingEl.dataset.split = "true";
-}
-
 function initReactiveHeader(headerEl) {
   if (!headerEl) return;
   let lastY = window.scrollY;
@@ -98,8 +77,5 @@ function initReactiveHeader(headerEl) {
 
 export function initMotion() {
   initReactiveHeader(document.querySelector(".site-header"));
-  if (!prefersReducedMotion()) {
-    splitHeadlineWords(document.getElementById("hero-title"));
-  }
   revealWithin(document);
 }
