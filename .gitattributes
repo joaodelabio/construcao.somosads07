@@ -1,0 +1,14 @@
+# Fim de linha estável: texto em LF; evidências append-only byte-stable.
+* text=auto eol=lf
+
+# Scripts executados em contêiner Linux/CI precisam de LF.
+*.sh text eol=lf
+.githooks/* text eol=lf
+
+# Binários comuns
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary

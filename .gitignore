@@ -1,0 +1,64 @@
+# --- Segredos ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*credential*
+# documentação nunca é ignorada por nome (ex.: credential-stuffing.md é conteúdo legítimo)
+!*.md
+
+# --- Sistema e editores ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# --- Configuração local de ferramentas de IA (o espelho .claude/ é versionado) ---
+.claude/settings.local.json
+
+# --- Builds e dependências ---
+node_modules/
+dist/
+build/
+out/
+coverage/
+target/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Dados e saídas locais ---
+*.log
+.dev-data/
+tmp/
+scratch/
+# evidências com dados reais de clientes nunca entram no Git (use dados fictícios em Docs/11-evidencias)
+evidencias-reais/
+
+# --- Publicação seletiva: governança só local ---
+Docs/
+.agents/
+.claude/
+.github/
+.githooks/
+scripts/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+SECURITY.md
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+.editorconfig
+.markdownlint.json
+.env.example
+inspo/
+inspo2/
+
+# --- Mídia original da obra (fonte local; o site publica só as versões otimizadas em assets/) ---
+midia-original/
