@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteUpdatedISO": "2026-12-12",
+    "siteUpdatedISO": "2026-12-13",
     "constructionStartYear": "2023"
   },
   "identity": {
@@ -75,27 +75,21 @@
   "history": {
     "sections": [
       {
-        "title": "Nossa História",
-        "body": "Desde 1962, a ADS da quadra 7 caminha servindo famílias e acolhendo vidas em Sobradinho. Ao longo de mais de seis décadas, construímos uma trajetória marcada pela fé, pelo ensino da Palavra e pelo cuidado com cada geração que passa por nossas portas."
-      },
-      {
-        "title": "Quem Somos",
-        "body": "Somos uma congregação da Assembleia de Deus em Sobradinho comprometida em ser uma igreja relevante, bíblica e de portas abertas, como uma família que caminha unida e estende a mão para a comunidade."
-      },
-      {
-        "title": "Para Toda a Família",
-        "body": "Contamos com cultos de celebração, momentos de ensino bíblico, culto de jovens, programações dedicadas às crianças e ações sociais voltadas para quem mais precisa. Também transmitimos nossos cultos online pelo canal SomosADS07."
-      },
-      {
-        "title": "Um Novo Tempo",
-        "body": "Hoje vivemos uma fase especial com a ampliação do nosso templo. Estamos preparando um espaço ainda mais acolhedor, acessível e estruturado para receber você, sua família e toda a comunidade de Sobradinho."
-      },
-      {
-        "title": "Venha nos visitar!",
-        "body": "Estamos na Quadra 07, Área Especial 02, em Sobradinho (DF). Será uma alegria receber você em um de nossos cultos."
+        "paragraphs": [
+          "Desde 1962, a ADS da quadra 7 caminha servindo famílias e acolhendo vidas em Sobradinho. Ao longo de mais de seis décadas, construímos uma trajetória marcada pela fé, pelo ensino da Palavra e pelo cuidado com cada geração que passa por nossas portas.",
+          "Somos uma congregação da Assembleia de Deus em Sobradinho comprometida em ser uma igreja relevante, bíblica e de portas abertas, como uma família que caminha unida e estende a mão para a comunidade.",
+          "Contamos com cultos de celebração, momentos de ensino bíblico, culto de jovens, programações dedicadas às crianças e ações sociais voltadas para quem mais precisa. Também transmitimos nossos cultos online pelo canal SomosADS07."
+        ]
       }
     ],
-    "milestones": []
+    "milestones": [],
+    "image": {
+      "src": "assets/img/sobre-fachada-antes.webp",
+      "width": 1152,
+      "height": 648,
+      "alt": "Fachada da igreja Assembleia de Deus Quadra 7 antes da obra de ampliação",
+      "caption": "A fachada da nossa igreja antes da obra"
+    }
   },
   "updates": [
     {
@@ -811,6 +805,342 @@
       "height": 850,
       "thumbWidth": 478,
       "thumbHeight": 850
+    },
+    {
+      "id": "2024-12-07-primeiro-culto-antes-da-mudanca-1",
+      "dateISO": "2024-12-07",
+      "mediaType": "image",
+      "src": "assets/img/obra/2024/2024-12-07-primeiro-culto-antes-da-mudanca-1.webp",
+      "thumbSrc": "assets/img/obra/2024/2024-12-07-primeiro-culto-antes-da-mudanca-1-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Primeiro culto antes da mudança",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 640,
+      "thumbHeight": 480
+    },
+    {
+      "id": "2024-12-07-primeiro-culto-antes-da-mudanca-2",
+      "dateISO": "2024-12-07",
+      "mediaType": "image",
+      "src": "assets/img/obra/2024/2024-12-07-primeiro-culto-antes-da-mudanca-2.webp",
+      "thumbSrc": "assets/img/obra/2024/2024-12-07-primeiro-culto-antes-da-mudanca-2-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Primeiro culto antes da mudança",
+      "width": 1600,
+      "height": 1200,
+      "thumbWidth": 640,
+      "thumbHeight": 480
+    },
+    {
+      "id": "2024-12-07-primeiro-culto-antes-da-mudanca-3",
+      "dateISO": "2024-12-07",
+      "mediaType": "image",
+      "src": "assets/img/obra/2024/2024-12-07-primeiro-culto-antes-da-mudanca-3.webp",
+      "thumbSrc": "assets/img/obra/2024/2024-12-07-primeiro-culto-antes-da-mudanca-3-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Primeiro culto antes da mudança",
+      "width": 1600,
+      "height": 900,
+      "thumbWidth": 640,
+      "thumbHeight": 360
+    },
+    {
+      "id": "2024-12-07-primeiro-culto-no-subsolo-antes-da-mudanca-1",
+      "dateISO": "2024-12-07",
+      "mediaType": "video",
+      "src": "assets/videos/obra/2024/2024-12-07-primeiro-culto-no-subsolo-antes-da-mudanca-1.mp4",
+      "thumbSrc": "assets/img/obra/2024/2024-12-07-primeiro-culto-no-subsolo-antes-da-mudanca-1-poster.webp",
+      "posterSrc": "assets/img/obra/2024/2024-12-07-primeiro-culto-no-subsolo-antes-da-mudanca-1-poster.webp",
+      "youtubeId": "",
+      "caption": "Primeiro culto no subsolo antes da mudança",
+      "width": 1280,
+      "height": 720,
+      "thumbWidth": 1280,
+      "thumbHeight": 720
+    },
+    {
+      "id": "2025-05-30-obra-1",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-1.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-1-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-2",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-2.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-2-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-3",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-3.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-3-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-4",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-4.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-4-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-5",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-5.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-5-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1067,
+      "height": 1600,
+      "thumbWidth": 427,
+      "thumbHeight": 640
+    },
+    {
+      "id": "2025-05-30-obra-6",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-6.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-6-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1038,
+      "height": 1600,
+      "thumbWidth": 415,
+      "thumbHeight": 640
+    },
+    {
+      "id": "2025-05-30-obra-7",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-7.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-7-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-8",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-8.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-8-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-9",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-9.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-9-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-10",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-10.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-10-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-11",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-11.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-11-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-12",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-12.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-12-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1067,
+      "height": 1600,
+      "thumbWidth": 427,
+      "thumbHeight": 640
+    },
+    {
+      "id": "2025-05-30-obra-13",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-13.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-13-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-05-30-obra-14",
+      "dateISO": "2025-05-30",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-05-30-obra-14.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-05-30-obra-14-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Obra",
+      "width": 1600,
+      "height": 1067,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-07-24-ultima-faxina-antes-de-voltar-1",
+      "dateISO": "2025-07-24",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-1.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-1-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Última faxina antes de voltar",
+      "width": 1068,
+      "height": 1600,
+      "thumbWidth": 427,
+      "thumbHeight": 640
+    },
+    {
+      "id": "2025-07-24-ultima-faxina-antes-de-voltar-2",
+      "dateISO": "2025-07-24",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-2.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-2-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Última faxina antes de voltar",
+      "width": 1600,
+      "height": 1068,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-07-24-ultima-faxina-antes-de-voltar-3",
+      "dateISO": "2025-07-24",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-3.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-3-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Última faxina antes de voltar",
+      "width": 1600,
+      "height": 1068,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-07-24-ultima-faxina-antes-de-voltar-4",
+      "dateISO": "2025-07-24",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-4.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-4-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Última faxina antes de voltar",
+      "width": 1600,
+      "height": 1068,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-07-24-ultima-faxina-antes-de-voltar-5",
+      "dateISO": "2025-07-24",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-5.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-5-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Última faxina antes de voltar",
+      "width": 1600,
+      "height": 1068,
+      "thumbWidth": 640,
+      "thumbHeight": 427
+    },
+    {
+      "id": "2025-07-24-ultima-faxina-antes-de-voltar-6",
+      "dateISO": "2025-07-24",
+      "mediaType": "image",
+      "src": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-6.webp",
+      "thumbSrc": "assets/img/obra/2025/2025-07-24-ultima-faxina-antes-de-voltar-6-thumb.webp",
+      "posterSrc": "",
+      "youtubeId": "",
+      "caption": "Última faxina antes de voltar",
+      "width": 1600,
+      "height": 1068,
+      "thumbWidth": 640,
+      "thumbHeight": 427
     }
   ],
   "perspectives": [

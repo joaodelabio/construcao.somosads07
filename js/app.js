@@ -49,11 +49,29 @@ function renderHistory(history) {
         if (sec.title) {
           article.append(createEl("h3", "about-block-title", sec.title));
         }
-        article.append(createEl("p", "about-block-body", sec.body || PENDING_MARKER));
+        const paragraphs = Array.isArray(sec.paragraphs) && sec.paragraphs.length ? sec.paragraphs : [sec.body];
+        paragraphs.forEach((text) => {
+          article.append(createEl("p", "about-block-body", text || PENDING_MARKER));
+        });
         sectionsEl.append(article);
       });
     } else {
       sectionsEl.append(createEl("p", "history-summary", (history && history.summary) || PENDING_MARKER));
+    }
+  }
+
+  const photo = history && history.image;
+  const photoFigure = document.getElementById("history-photo");
+  if (photoFigure) {
+    const ok = photo && typeof photo.src === "string" && photo.src.startsWith("assets/");
+    photoFigure.hidden = !ok;
+    if (ok) {
+      const img = document.getElementById("history-photo-img");
+      img.src = photo.src;
+      img.alt = photo.alt || "";
+      if (photo.width) img.width = photo.width;
+      if (photo.height) img.height = photo.height;
+      document.getElementById("history-photo-caption").textContent = photo.caption || "";
     }
   }
 

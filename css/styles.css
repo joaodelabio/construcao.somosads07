@@ -721,6 +721,29 @@ h2 {
   max-width: 60ch;
 }
 
+.about-block-body + .about-block-body {
+  margin-top: 16px;
+}
+
+.about-photo {
+  margin-top: 32px;
+}
+
+.about-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--line-hairline);
+  background: var(--surface-paper);
+}
+
+.about-photo figcaption {
+  margin-top: 10px;
+  font-family: var(--font-tight);
+  font-size: 0.8125rem;
+  color: var(--surface-ash);
+}
+
 .about-facts {
   margin-top: 32px;
   padding-top: 24px;
@@ -1341,6 +1364,28 @@ h2 {
   font-size: 1.125rem;
   color: var(--surface-graphite);
   max-width: 44ch;
+}
+
+.visit-invite {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-hairline);
+  max-width: 44ch;
+}
+
+.visit-invite-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--surface-ink);
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+
+.visit-invite-body {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--surface-graphite);
 }
 
 .location-actions {
